@@ -6,6 +6,7 @@ public class Main {
             // made by leena
         } else {
             System.out.println("No argument given.");
+            System.out.println("Assignment 5 - Leena");
         }
     }
 }
